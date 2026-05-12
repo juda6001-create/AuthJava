@@ -1,0 +1,13 @@
+/Users/mymac/auth-system/src/main/java/com/example/auth/exception/EmailAlreadyExistsException.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/exception/GlobalExceptionHandler.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/dto/LoginRequest.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/config/SecurityConfig.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/model/User.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/service/AuthServiceImpl.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/AuthApplication.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/dto/AuthResponse.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/service/AuthService.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/dto/RegisterRequest.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/repository/InMemoryUserRepository.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/exception/InvalidCredentialsException.java
+/Users/mymac/auth-system/src/main/java/com/example/auth/controller/AuthController.java
